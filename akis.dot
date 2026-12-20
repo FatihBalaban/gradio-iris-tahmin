@@ -1,0 +1,16 @@
+digraph akis {
+graph [bgcolor="white",pad=.2,nodesep=.32,ranksep=.32,dpi=180]
+node [shape=box,style="rounded,filled",fillcolor="#e3f5ef",color="#168477",fontname="DejaVu Sans",fontsize=12,margin=".18,.10"]
+edge [color="#305268",arrowsize=.7,fontname="DejaVu Sans",fontsize=10]
+a[label="Iris • 150 kayıt"]
+b[label="120 eğitim kaydı\nÖlçekle ve modeli eğit"]
+c[label="30 test kaydı\nDoğruluğu ölç ve kaydet"]
+d[label="Dört ölçü + eşik"]
+e[label="Üç türün olasılığını hesapla\nEn büyük değeri güven skoru olarak al"]
+f[label="Güven ≥ eşik mi?",shape=diamond,style=filled,fillcolor="#ffefce"]
+g[label="Eşik karşılandı"]
+h[label="Düşük güven uyarısı",fillcolor="#ffefce"]
+i[label="Türü, güveni ve olasılık çubuklarını göster"]
+a->b; a->c; b->c[label="model"]; b->e; d->e; e->f; f->g[label="Evet"]; f->h[label="Hayır"]; g->i; h->i
+{rank=same;b;c}
+}
