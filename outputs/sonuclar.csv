@@ -1,0 +1,6 @@
+test_id,canak_boy,canak_en,tac_boy,tac_en,gercek,tahmin,guven_yuzde
+0,4.4,3.0,1.3,0.2,setosa,setosa,97.88
+2,4.9,2.4,3.3,1.0,versicolor,versicolor,84.25
+10,7.3,2.9,6.3,1.8,virginica,virginica,91.49
+1,6.1,3.0,4.9,1.8,virginica,virginica,62.7
+23,6.1,2.6,5.6,1.4,virginica,versicolor,51.45
